@@ -1,0 +1,20 @@
+# Nextflow core tracking and work directories (CRITICAL)
+.nextflow/
+.nextflow.log*
+work/
+samplesheet.csv
+# Pipeline execution outputs & reports
+results/
+output/
+reports/
+*.html
+*.txt
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Heavy data/cache files (e.g., conda/singularity environments if created locally)
+.conda/
+.environment/
+work_dir/
