@@ -19,3 +19,11 @@ Thumbs.db
 .environment/
 work_dir/
 test_run/
+test_run_qc/
+test_stub_qc/
+test_stub/
+*.fastq.gz
+*.bam
+*.bai
+*.fasta
+*.fna
